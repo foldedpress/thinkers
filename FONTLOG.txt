@@ -1,0 +1,59 @@
+FONTLOG for Thinkers
+====================
+
+This file provides detailed information on the Thinkers font software.
+이 파일은 Thinkers 글꼴 소프트웨어의 기록이다.
+
+
+Basic Font Information / 기본 정보
+----------------------------------
+
+Thinkers는 사상가 스물여섯 명의 딩벳 글꼴이다. 대문자 A–Z는 정면 초상과 이름 띠,
+소문자 a–z는 그 사람의 물건이나 조형과 캡션이다. 들뢰즈와, 들뢰즈가 책과 글에서
+다루었거나 함께 쓴 스물다섯 명을 태어난 순서대로 놓았다. 모든 그림은 검정, 가로 해칭,
+흰 바탕 세 가지로 다시 새겼고, 해칭 간격은 1000 단위에 12다.
+스타일 세트 1(ss01)을 켜면 이름이 한글로 바뀐다.
+
+Thinkers is a dingbat font of twenty-six thinkers. Capitals A-Z are frontal portraits
+with name ribbons; lowercase a-z are an object or figure for each person, with a caption.
+Deleuze and twenty-five people he wrote about or wrote with are set in order of birth.
+Every image is re-engraved in three tones (black, horizontal hatching, white) with a
+hatch pitch of 12 units per 1000. Stylistic set 1 (ss01) switches the names to Korean.
+
+Glyphs: A-Z, a-z, space; 52 alternates (.ko) reached through ss01. 106 glyphs in all.
+
+Version 1.000, 2026-12-09
+License: SIL Open Font License 1.1 (OFL.txt)
+No Reserved Font Name is declared for this font.
+
+
+AI
+--
+
+AI의 도움을 받아 만들었다. 방향과 기준은 내가 정했고, 사람과 원본을 고르고 새겨
+글꼴로 굽는 일은 AI와 함께했다.
+
+Made with the help of AI. Han Haram set the direction and the criteria; choosing the
+people and the sources, engraving them and building the font were done together with AI.
+
+
+ChangeLog
+---------
+
+2026-12-09 (Han Haram Design Studio) Thinkers Version 1.000
+- First release. 26 portraits, 26 objects, 52 Korean-name alternates (ss01).
+  OTF, TTF and WOFF2.
+
+
+Acknowledgements
+----------------
+
+N: Han Haram Design Studio (한하람디자인스튜디오)
+W: https://notjust.co.kr
+D: Direction, selection, engraving
+
+N: The Hahmlet Project Authors (Hypertype)
+W: https://github.com/hyper-type/hahmlet
+D: The ribbon and caption lettering is derived from Hahmlet (SIL OFL 1.1)
+
+Image sources are listed in SOURCES.md.
